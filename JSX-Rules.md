@@ -1,5 +1,3 @@
-# JSX
-
 If a tag is empty, close it on its declaration.
 
 Example:
