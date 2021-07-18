@@ -30,10 +30,10 @@ import ReactDOM from 'react-dom';
 import { createGlobalStyle } from 'styled-components';
 
 import * as S from './styles';
-import * as E from '../config/enums';
-import * as T from '../config/types';
 import Footer from '../components/footer';
 import Header from '../components/header';
+import * as E from '../config/enums';
+import * as T from '../config/types';
 import About from '../pages/about';
 import Contact from '../pages/contact';
 import Home from '../pages/home';
